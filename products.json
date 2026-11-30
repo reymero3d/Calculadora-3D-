@@ -1723,7 +1723,7 @@
       }
     },
     {
-      "id": "prod_1796057838604",
+      "id": "sb_4796b578-ff97-4185-8980-d16d6ed4d4d5",
       "name": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
       "data": {
         "productName": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
@@ -1737,12 +1737,8 @@
         "profitMultiplier": 3,
         "roundTo": 500,
         "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/193180995/instance/2025-01-03_03c0547da8cd3.png",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg",
         "productMedia": [
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/193180995/instance/2025-01-03_03c0547da8cd3.png"
-          },
           {
             "type": "image",
             "url": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg"
@@ -1751,7 +1747,8 @@
         "published": true,
         "inStock": true,
         "rawPrice": 7000
-      }
+      },
+      "_sbJustSaved": 1796057839517
     }
   ]
 }
