@@ -841,6 +841,27 @@
       }
     },
     {
+      "id": "sb_c69a933b-f26f-456b-af09-866deff86ffc",
+      "name": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
+      "data": {
+        "productName": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
+        "category": "Pokemon",
+        "colors": 1,
+        "hours": 5,
+        "minutes": 50,
+        "grams": 96,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 3,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/429361242/instance/2025-10-03_3b948aeca54a2.jpg",
+        "rawPrice": 8500,
+        "published": true,
+        "inStock": true
+      }
+    },
+    {
       "id": "sb_e40160e2-9198-4e10-a5b4-de6a77cb96d4",
       "name": "Kurenai Yūhi Naruto Hueforge",
       "data": {
@@ -1702,40 +1723,35 @@
       }
     },
     {
-      "id": "sb_c69a933b-f26f-456b-af09-866deff86ffc",
-      "name": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
+      "id": "prod_1796057838604",
+      "name": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
       "data": {
-        "productName": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
+        "productName": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
         "category": "Pokemon",
         "colors": 1,
         "hours": 5,
-        "minutes": 50,
-        "grams": 96,
+        "minutes": 27,
+        "grams": 78,
         "insumos": 0,
         "quantity": 1,
         "profitMultiplier": 3,
         "roundTo": 500,
         "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/429361242/instance/2025-10-03_3b948aeca54a2.jpg",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/193180995/instance/2025-01-03_03c0547da8cd3.png",
         "productMedia": [
           {
             "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/429361242/instance/2025-10-03_3b948aeca54a2.jpg"
+            "url": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/193180995/instance/2025-01-03_03c0547da8cd3.png"
           },
           {
             "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/design/2025-10-03_1ddbe672c6bdc.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/design/2025-10-03_69e3cfa492f3d.jpg"
+            "url": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg"
           }
         ],
         "published": true,
         "inStock": true,
-        "rawPrice": 8500
-      },
-      "_sbJustSaved": 1796057450118
+        "rawPrice": 7000
+      }
     }
   ]
 }
