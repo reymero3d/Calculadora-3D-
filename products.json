@@ -1681,7 +1681,7 @@
       }
     },
     {
-      "id": "prod_1796006973043",
+      "id": "sb_169fded1-f513-46dc-b8ae-49a5b298b6fc",
       "name": "龙虾小兵 (宝可梦) multipiezas 10 cm de alto",
       "data": {
         "productName": "龙虾小兵 (宝可梦) multipiezas 10 cm de alto",
@@ -1705,7 +1705,8 @@
         "published": true,
         "inStock": true,
         "rawPrice": 9500
-      }
+      },
+      "_sbJustSaved": 1796006973658
     }
   ]
 }
