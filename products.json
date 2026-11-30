@@ -1684,7 +1684,7 @@
       "id": "sb_169fded1-f513-46dc-b8ae-49a5b298b6fc",
       "name": "龙虾小兵 (宝可梦) multipiezas 10 cm de alto",
       "data": {
-        "productName": "龙虾小兵 (宝可梦) multipiezas 10 cm de alto",
+        "productName": "Corphish (Pokémon) multipiezas 10 cm de alto",
         "category": "Pokemon",
         "colors": 1,
         "hours": 5,
@@ -1705,8 +1705,7 @@
         "published": true,
         "inStock": true,
         "rawPrice": 9500
-      },
-      "_sbJustSaved": 1796006973658
+      }
     }
   ]
 }
