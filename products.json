@@ -1093,6 +1093,27 @@
       }
     },
     {
+      "id": "sb_4796b578-ff97-4185-8980-d16d6ed4d4d5",
+      "name": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
+      "data": {
+        "productName": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
+        "category": "Pokemon",
+        "colors": 1,
+        "hours": 5,
+        "minutes": 27,
+        "grams": 78,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 3,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg",
+        "rawPrice": 7000,
+        "published": true,
+        "inStock": true
+      }
+    },
+    {
       "id": "sb_3f930d96-7163-4873-8b83-0ec771764d98",
       "name": "Michael Myers",
       "data": {
@@ -1723,32 +1744,26 @@
       }
     },
     {
-      "id": "sb_4796b578-ff97-4185-8980-d16d6ed4d4d5",
-      "name": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
+      "id": "prod_1796227632560",
+      "name": "Scorpios Rex",
       "data": {
-        "productName": "Mega Ampharos (Pokémon) Multipartes 90mm de Alto",
-        "category": "Pokemon",
-        "colors": 1,
-        "hours": 5,
-        "minutes": 27,
-        "grams": 78,
+        "productName": "Scorpios Rex",
+        "category": "Dinosaurio",
+        "colors": 3,
+        "hours": 9,
+        "minutes": 31,
+        "grams": 99,
         "insumos": 0,
         "quantity": 1,
-        "profitMultiplier": 3,
+        "profitMultiplier": 4,
         "roundTo": 500,
         "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg",
-        "productMedia": [
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/USc1994daf4ce408/design/2025-01-03_b2ddd8850322d.jpg"
-          }
-        ],
+        "productImage": "",
+        "productMedia": [],
         "published": true,
         "inStock": true,
-        "rawPrice": 7000
-      },
-      "_sbJustSaved": 1796057839517
+        "rawPrice": 12500
+      }
     }
   ]
 }
