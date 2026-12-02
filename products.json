@@ -1798,6 +1798,28 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796230496534",
+      "name": "...",
+      "data": {
+        "productName": "...",
+        "category": "",
+        "colors": 1,
+        "hours": 0,
+        "minutes": 0,
+        "grams": 0,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "",
+        "productMedia": [],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 0
+      }
     }
   ]
 }
