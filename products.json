@@ -1742,6 +1742,49 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796232960485",
+      "name": "FantasyZ",
+      "data": {
+        "productName": "FantasyZ",
+        "category": "",
+        "colors": 1,
+        "hours": 4,
+        "minutes": 31,
+        "grams": 64,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/USf72531d37d24fb/design/6f6f41d5630d0691.png?x-oss-process=image/resize,w_1200/ignore-error,1",
+        "productMedia": [
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/USf72531d37d24fb/design/6f6f41d5630d0691.png?x-oss-process=image/resize,w_1200/ignore-error,1"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/product/youzan/youzanInstruction.png);--mui-palette-imageSystem-pointPage-pointCardBg:url(https://makerworld.bblmw.com/makerworld/points/point_card_bg_light.png);--mui-palette-imageSystem-boostPage-boostRule:url(https://makerworld.bblmw.com/makerworld/boost/20240416/boostRuleBg-4.png);--mui-palette-imageSystem-userCard-userCardBg:url(https://makerworld.bblmw.com/makerworld/static/user/UserCardbg.png?x-oss-process=image/resize,w_400/format,webp);--mui-palette-specialColorSystem-pointPage-pointRulesBg:linear-gradient(180deg"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/product/youzan/youzanInstruction_dark.png);--mui-palette-imageSystem-pointPage-pointCardBg:url(https://makerworld.bblmw.com/makerworld/points/point_card_bg_dark.png);--mui-palette-imageSystem-boostPage-boostRule:url(https://makerworld.bblmw.com/makerworld/boost/20240416/boostRuleBgDark-4.png);--mui-palette-imageSystem-userCard-userCardBg:url(https://makerworld.bblmw.com/makerworld/static/user/UserCardbg_dark.png?x-oss-process=image/resize,w_400/format,webp);--mui-palette-specialColorSystem-pointPage-pointRulesBg:#3D3D3D;--mui-palette-specialColorSystem-pointPage-pointRulesModuleTitleBg:#525252;--mui-palette-specialColorSystem-userInitPage-headerBgBefore:transparent;--mui-palette-specialColorSystem-userInitPage-headerBgAfter:transparent;--mui-palette-specialColorSystem-designCard-supplyLabelColor:#5098FF;--mui-palette-Alert-errorColor:rgb(255"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/commercial/product_detail_commercialBG.png?x-oss-process=image/resize,w_1624/format,webp);-webkit-background-size:100%"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/static/assets/points/coin_big.png"
+          }
+        ],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 7500
+      }
     }
   ]
 }
