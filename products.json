@@ -2065,41 +2065,6 @@
         "published": true,
         "inStock": true
       }
-    },
-    {
-      "id": "sb_c69a933b-f26f-456b-af09-866deff86ffc",
-      "name": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
-      "data": {
-        "productName": "Krabby (Pokemon) de piezas múltiples 10cm de alto",
-        "category": "Pokemon",
-        "colors": 1,
-        "hours": 5,
-        "minutes": 50,
-        "grams": 96,
-        "insumos": 0,
-        "quantity": 1,
-        "profitMultiplier": 3,
-        "roundTo": 500,
-        "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/429361242/instance/2025-10-03_3b948aeca54a2.jpg",
-        "productMedia": [
-          {
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/429361242/instance/2025-10-03_3b948aeca54a2.jpg",
-            "type": "image"
-          },
-          {
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/design/2025-10-03_1ddbe672c6bdc.jpg",
-            "type": "image"
-          },
-          {
-            "url": "https://makerworld.bblmw.com/makerworld/model/USe0e062037fd208/design/2025-10-03_69e3cfa492f3d.jpg",
-            "type": "image"
-          }
-        ],
-        "rawPrice": 8500,
-        "published": true,
-        "inStock": true
-      }
     }
   ]
 }
