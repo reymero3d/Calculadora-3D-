@@ -1742,6 +1742,28 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796305967146",
+      "name": "Pteranodon",
+      "data": {
+        "productName": "Pteranodon",
+        "category": "Dinosaurios",
+        "colors": 3,
+        "hours": 9,
+        "minutes": 40,
+        "grams": 112,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "",
+        "productMedia": [],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 13500
+      }
     }
   ]
 }
