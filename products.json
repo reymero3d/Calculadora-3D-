@@ -1868,6 +1868,28 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796358419165",
+      "name": "Brachiosaurus",
+      "data": {
+        "productName": "Brachiosaurus",
+        "category": "Dinosaurios",
+        "colors": 3,
+        "hours": 8,
+        "minutes": 4,
+        "grams": 180,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "",
+        "productMedia": [],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 20500
+      }
     }
   ]
 }
