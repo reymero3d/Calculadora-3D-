@@ -22,6 +22,27 @@
       }
     },
     {
+      "id": "sb_e5ba9084-8cc8-417f-b9dc-0f2366734682",
+      "name": "[object Object]",
+      "data": {
+        "productName": "[object Object]",
+        "category": "",
+        "colors": 1,
+        "hours": 0,
+        "minutes": 0,
+        "grams": 0,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "",
+        "rawPrice": 0,
+        "published": true,
+        "inStock": true
+      }
+    },
+    {
       "id": "sb_08f46e58-0244-4e42-8419-2f760783574c",
       "name": "#0007 Squirtle HQ - 20cm Multipartes",
       "data": {
@@ -1891,25 +1912,46 @@
       }
     },
     {
-      "id": "prod_1796369211516",
-      "name": "[object Object]",
+      "id": "prod_1796369579178",
+      "name": "Dummy 13 Escala 200%",
       "data": {
-        "productName": "[object Object]",
+        "productName": "Dummy 13 Escala 200%",
         "category": "",
         "colors": 1,
-        "hours": 0,
-        "minutes": 0,
-        "grams": 0,
+        "hours": 8,
+        "minutes": 33,
+        "grams": 135.4434,
         "insumos": 0,
         "quantity": 1,
         "profitMultiplier": 4,
         "roundTo": 500,
         "currency": "ARS",
-        "productImage": "",
-        "productMedia": [],
+        "productImage": "https://pic2-cdn.creality.com/crealityCloud/upload/5fb036f10a42db18cfb8225e5036e9bf.jpeg",
+        "productMedia": [
+          {
+            "type": "image",
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/5fb036f10a42db18cfb8225e5036e9bf.jpeg"
+          },
+          {
+            "type": "image",
+            "url": "https://pic2-cdn.creality.com/crealityCloud/common/b8af54b167486cefc05a5ed4b69ad187.webp"
+          },
+          {
+            "type": "image",
+            "url": "https://pic2-cdn.creality.com/crealityCloud/common/a66d47610620e7165ac46225dda0cd52.webp"
+          },
+          {
+            "type": "image",
+            "url": "https://pic2-cdn.creality.com/crealityCloud/common/d502a2ea9122aa57e8da81ef361b1be4.webp"
+          },
+          {
+            "type": "image",
+            "url": "https://pic2-cdn.creality.com/pic/a1e596fbabb30e37dcb69c43c630ab4e.png"
+          }
+        ],
         "published": true,
         "inStock": true,
-        "rawPrice": 0
+        "rawPrice": 16000
       }
     }
   ]
