@@ -1868,6 +1868,49 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796358346100",
+      "name": "Brachiosaurus",
+      "data": {
+        "productName": "Brachiosaurus",
+        "category": "Dinosaurios",
+        "colors": 3,
+        "hours": 8,
+        "minutes": 4,
+        "grams": 180,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_3289161bb400a.jpg",
+        "productMedia": [
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_3289161bb400a.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_634f4689b35dd.png"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_7ec81e11311c3.png"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_37a3e45449642.png"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_d9b92121a5ffb.jpg"
+          }
+        ],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 20500
+      }
     }
   ]
 }
