@@ -1847,49 +1847,6 @@
         "published": true,
         "inStock": true
       }
-    },
-    {
-      "id": "prod_1796349040392",
-      "name": "Pokémon Chespin 15cm｜🎨13 piezas de color｜🚫No se requiere AMS",
-      "data": {
-        "productName": "Pokémon Chespin 15cm｜🎨13 piezas de color｜🚫No se requiere AMS",
-        "category": "",
-        "colors": 13,
-        "hours": 26,
-        "minutes": 12.783333,
-        "grams": 486,
-        "insumos": 0,
-        "quantity": 1,
-        "profitMultiplier": 4,
-        "roundTo": 500,
-        "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/d95cf7d17ccd747d.jpg",
-        "productMedia": [
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/d95cf7d17ccd747d.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/3db600c9f818777a.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/b84abe4cf639f750.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/8071aeda71158fe0.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/DSM00000003717092/design/ddf07986515ce4d8.jpg"
-          }
-        ],
-        "published": true,
-        "inStock": true,
-        "rawPrice": 56500
-      }
     }
   ]
 }
