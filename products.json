@@ -1849,11 +1849,11 @@
       }
     },
     {
-      "id": "prod_1796349547261",
+      "id": "sb_1446fb59-6158-4655-aeb7-f841d378474b",
       "name": "Dummy 13 Versión 1.0 200% + Accesorios",
       "data": {
         "productName": "Dummy 13 Versión 1.0 200% + Accesorios",
-        "category": "",
+        "category": "Figuras",
         "colors": 3,
         "hours": 15,
         "minutes": 17.25,
@@ -1880,16 +1880,13 @@
           {
             "type": "image",
             "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_654135b34c42b.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_d40297bd394df8.gif"
           }
         ],
         "published": true,
         "inStock": true,
         "rawPrice": 29000
-      }
+      },
+      "_sbJustSaved": 1796349548446
     }
   ]
 }
