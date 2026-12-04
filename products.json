@@ -1933,7 +1933,7 @@
       }
     },
     {
-      "id": "prod_1796401004947",
+      "id": "sb_eb8f4fa4-708e-48ed-8d03-ecc268ebb73c",
       "name": "Llavero Soporte de Celular Liso",
       "data": {
         "productName": "Llavero Soporte de Celular Liso",
@@ -1965,7 +1965,8 @@
         "published": true,
         "inStock": true,
         "rawPrice": 1000
-      }
+      },
+      "_sbJustSaved": 1796401005568
     }
   ]
 }
