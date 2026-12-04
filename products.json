@@ -1912,11 +1912,11 @@
       }
     },
     {
-      "id": "prod_1796392272945",
+      "id": "sb_812ec707-f056-47f0-bbf6-0ae0a7afd660",
       "name": "Trunks Super Saiyan Dragon Ball Ζ / Sin AMS",
       "data": {
-        "productName": "Trunks Super Saiyan Dragon Ball Ζ / Sin AMS",
-        "category": "",
+        "productName": "Trunks Super Saiyan Dragon Ball Ζ",
+        "category": "Dragon Ball",
         "colors": 5,
         "hours": 6,
         "minutes": 19.083333,
@@ -1952,7 +1952,8 @@
         "published": true,
         "inStock": true,
         "rawPrice": 18000
-      }
+      },
+      "_sbJustSaved": 1796392274041
     }
   ]
 }
