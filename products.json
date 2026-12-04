@@ -379,6 +379,27 @@
       }
     },
     {
+      "id": "sb_1446fb59-6158-4655-aeb7-f841d378474b",
+      "name": "Dummy 13 Versión 1.0 200% + Accesorios",
+      "data": {
+        "productName": "Dummy 13 Versión 1.0 200% + Accesorios",
+        "category": "Figuras",
+        "colors": 3,
+        "hours": 15,
+        "minutes": 17.25,
+        "grams": 249,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/c8b11ae88aed95e0.gif",
+        "rawPrice": 29000,
+        "published": true,
+        "inStock": true
+      }
+    },
+    {
       "id": "sb_c0a90aa3-b1fd-40e9-b2d8-284ac1165c4c",
       "name": "Eevee golpeado por una pokebola (SIN AMS）",
       "data": {
@@ -1846,89 +1867,6 @@
         "rawPrice": 7000,
         "published": true,
         "inStock": true
-      }
-    },
-    {
-      "id": "sb_1446fb59-6158-4655-aeb7-f841d378474b",
-      "name": "Dummy 13 Versión 1.0 200% + Accesorios",
-      "data": {
-        "productName": "Dummy 13 Versión 1.0 200% + Accesorios",
-        "category": "Figuras",
-        "colors": 3,
-        "hours": 15,
-        "minutes": 17.25,
-        "grams": 249,
-        "insumos": 0,
-        "quantity": 1,
-        "profitMultiplier": 4,
-        "roundTo": 500,
-        "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/c8b11ae88aed95e0.gif",
-        "productMedia": [
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/c8b11ae88aed95e0.gif"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_d3384b271495c8.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_6fdf01a71ae328.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_654135b34c42b.jpg"
-          }
-        ],
-        "published": true,
-        "inStock": true,
-        "rawPrice": 29000
-      },
-      "_sbJustSaved": 1796349548446
-    },
-    {
-      "id": "prod_1796354213610",
-      "name": "Chikorita Multicolor",
-      "data": {
-        "productName": "Chikorita Multicolor",
-        "category": "",
-        "colors": 4,
-        "hours": 16,
-        "minutes": 22.6,
-        "grams": 317,
-        "insumos": 0,
-        "quantity": 1,
-        "profitMultiplier": 4,
-        "roundTo": 500,
-        "currency": "ARS",
-        "productImage": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_3289161bb400a.jpg",
-        "productMedia": [
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_3289161bb400a.jpg"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_634f4689b35dd.png"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_7ec81e11311c3.png"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_37a3e45449642.png"
-          },
-          {
-            "type": "image",
-            "url": "https://makerworld.bblmw.com/makerworld/model/US14c085b3dbf848/design/2025-01-27_d9b92121a5ffb.jpg"
-          }
-        ],
-        "published": true,
-        "inStock": true,
-        "rawPrice": 36500
       }
     }
   ]
