@@ -1847,6 +1847,49 @@
         "published": true,
         "inStock": true
       }
+    },
+    {
+      "id": "prod_1796349547261",
+      "name": "Dummy 13 Versión 1.0 200% + Accesorios",
+      "data": {
+        "productName": "Dummy 13 Versión 1.0 200% + Accesorios",
+        "category": "",
+        "colors": 3,
+        "hours": 15,
+        "minutes": 17.25,
+        "grams": 249,
+        "insumos": 0,
+        "quantity": 1,
+        "profitMultiplier": 4,
+        "roundTo": 500,
+        "currency": "ARS",
+        "productImage": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/c8b11ae88aed95e0.gif",
+        "productMedia": [
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/c8b11ae88aed95e0.gif"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_d3384b271495c8.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_6fdf01a71ae328.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_654135b34c42b.jpg"
+          },
+          {
+            "type": "image",
+            "url": "https://makerworld.bblmw.com/makerworld/model/UScfcca5568e6272/design/2025-11-08_d40297bd394df8.gif"
+          }
+        ],
+        "published": true,
+        "inStock": true,
+        "rawPrice": 29000
+      }
     }
   ]
 }
