@@ -2,14 +2,14 @@
   "products": [
     {
       "id": "sb_bf77712c-702f-4b6a-940a-b17eccccd4dc",
-      "name": "¡Fanart de Gaara! (30 cm de altura)",
+      "name": "Iron Man",
       "data": {
-        "productName": "¡Gracias 9K! ¡Fanart de Gaara! (30 cm de altura)",
-        "category": "Naruto",
+        "productName": "Iron Man",
+        "category": "Minecraft",
         "colors": 1,
-        "hours": 30,
-        "minutes": 15.43,
-        "grams": 387,
+        "hours": 4,
+        "minutes": 27,
+        "grams": 59,
         "insumos": 0,
         "quantity": 1,
         "profitMultiplier": 4,
@@ -22,7 +22,7 @@
             "type": "image"
           }
         ],
-        "rawPrice": 46500,
+        "rawPrice": 7000,
         "published": true,
         "inStock": true
       }
@@ -2255,7 +2255,7 @@
       "name": "¡Fanart de Gaara! (30 cm de altura)",
       "data": {
         "productName": "¡Gracias 9K! ¡Fanart de Gaara! (30 cm de altura)",
-        "category": "",
+        "category": "Naruto",
         "colors": 8,
         "hours": 30,
         "minutes": 15.43,
