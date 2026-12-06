@@ -196,7 +196,7 @@
           <div class="info">
             ${p.category ? `<div class="cat">${escapeHtml(p.category)}</div>` : ""}
             <h2>${escapeHtml(p.name)}</h2>
-            ${p.description ? `<div class="desc">${escapeHtml(p.description)}</div>` : ""}
+            ${p.description && p.description !== p.name ? `<div class="desc">${escapeHtml(p.description)}</div>` : ""}
             <div class="price">${money(p.price)}</div>
             <div class="stock">${p.in_stock ? "Disponible" : "Sin stock"}</div>
             <div class="cart-add-row">
