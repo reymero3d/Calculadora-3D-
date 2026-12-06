@@ -251,6 +251,14 @@
       return String(v ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
     }
 
+    // La descripción suele guardarse igual al nombre; no repetirla en la tarjeta.
+    function redundantDesc(p) {
+      const d = String((p && p.description) || "").trim().toLowerCase();
+      const n = String((p && p.name) || "").trim().toLowerCase();
+      if (!d) return true;
+      return d === n || (n && (d.includes(n) || n.includes(d)));
+    }
+
     let products = [];
     let searchTerm = "";
     let categoryFilter = "";
@@ -340,7 +348,7 @@
             </div>
             <div class="body">
               <h3 class="name">${escapeHtml(p.name)}</h3>
-              ${p.description ? `<div class="desc">${escapeHtml(p.description)}</div>` : ""}
+              ${!redundantDesc(p) ? `<div class="desc">${escapeHtml(p.description)}</div>` : ""}
               <div class="stock"><span class="dot"></span>Disponible</div>
               <div class="price-row">
                 <div class="price">${money(p.price)}</div>
