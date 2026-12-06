@@ -166,11 +166,6 @@
             <option value="Herramientas">
           </datalist>
         </div>
-        <div class="field">
-          <label class="label">Nombre del producto (cliente)</label>
-          <input type="text" id="editProductName" placeholder="Nombre para el cliente">
-        </div>
-
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
           <div class="field">
             <label class="label">Gramos</label>
@@ -404,7 +399,7 @@
       const code = d.currency || "ARS";
       const sym = SYM[code] || "$";
       const price = M(d.rawPrice) || 0;
-      const name = String(d.productName || p.name || "Producto").trim();
+      const name = String(p.name || d.productName || "Producto").trim();
       const num = n => (Number.isFinite(n) ? n : 0).toLocaleString("es-AR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
       const doc = new jsPDF({ unit: "mm", format: "a4" });
       const pageW = doc.internal.pageSize.getWidth();
@@ -668,7 +663,7 @@
         id: "sb_" + r.id,
         name: r.name,
         data: {
-          productName: r.description || r.name,
+          productName: r.name || r.description || "",
           category: r.category || "",
           colors: c.colors || 1,
           hours: c.hours || 0,
@@ -714,7 +709,7 @@
       const cover = d.productImage === "" ? null : ((mediaArr.find(m=>m.type==='image')||{}).url || d.productImage || null);
       const productRow = {
         name: pr.name,
-        description: d.productName || pr.name,
+        description: pr.name || "",
         category: d.category || null,
         price: d.rawPrice || 0,
         image_url: cover,
@@ -804,7 +799,6 @@
       const d = p.data || {};
       $("editName").value = p.name || "";
       $("editCategory").value = d.category || "";
-      $("editProductName").value = d.productName || "";
       $("editGrams").value = d.grams || 0;
       $("editHours").value = d.hours || 0;
       $("editMinutes").value = d.minutes || 0;
@@ -880,7 +874,7 @@
       if (!p) return;
       p.name = $("editName").value.trim() || p.name;
       p.data = p.data || {};
-      p.data.productName = $("editProductName").value.trim();
+      p.data.productName = p.name;
       p.data.category = $("editCategory").value.trim();
       p.data.grams = M($("editGrams").value);
       p.data.hours = M($("editHours").value);
@@ -962,7 +956,6 @@
               <div class="body">
                 <h3 class="name">${escapeHtml(p.name || "Sin nombre")}</h3>
                 ${d.category ? `<div class="meta" style="color:var(--accent);font-weight:600;">${escapeHtml(d.category)}</div>` : ""}
-                <div class="meta">${escapeHtml(d.productName || "")}</div>
                 ${grams ? `<div class="meta">${grams} g · ${timeStr}</div>` : ""}
                 ${mult ? `<div class="meta">Multiplicador ×${mult}</div>` : ""}
                 <div class="price">${money(sale, code)}</div>
