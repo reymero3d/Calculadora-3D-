@@ -680,7 +680,7 @@
           roundTo: c.round_to || 0,
           currency: c.currency || "ARS",
           productImage: r.image_url || "",
-          productMedia: Array.isArray(r.media) ? r.media.slice(0, 5) : (r.image_url ? [{type:'image',url:r.image_url}] : []),
+          productMedia: Array.isArray(r.media) ? r.media.slice(0, 30) : (r.image_url ? [{type:'image',url:r.image_url}] : []),
           rawPrice: c.raw_price || r.price || 0,
           published: r.published,
           inStock: r.in_stock,
@@ -709,8 +709,9 @@
         const { data: same } = await sb.from("products").select("id").ilike("name", sbLikeName(pr.name)).limit(1);
         if (same && same.length) sbId = same[0].id;
       }
-      const mediaArr = Array.isArray(d.productMedia) ? d.productMedia.filter(m => m && m.url && (m.type==='image'||m.type==='video')).slice(0, 5) : [];
-      const cover = (mediaArr.find(m=>m.type==='image')||{}).url || d.productImage || null;
+      const mediaArr = Array.isArray(d.productMedia) ? d.productMedia.filter(m => m && m.url && (m.type==='image'||m.type==='video')).slice(0, 30) : [];
+      // Si se quitó la foto, productMedia viejo no debe reintroducirla como portada.
+      const cover = d.productImage === "" ? null : ((mediaArr.find(m=>m.type==='image')||{}).url || d.productImage || null);
       const productRow = {
         name: pr.name,
         description: d.productName || pr.name,
@@ -720,7 +721,8 @@
         published: d.published !== false,
         in_stock: d.inStock !== false,
       };
-      if (mediaArr.length) productRow.media = mediaArr;
+      // Enviar también [] para que quitar la última foto borre la galería en Supabase.
+      productRow.media = mediaArr;
       async function writeRow(row, id) {
         let r = id
           ? await sb.from("products").update(row).eq("id", id).select().single()
@@ -733,8 +735,23 @@
       }
       let prod = null;
       if (sbId) {
-        const res = await writeRow(productRow, sbId);
-        if (res.error) { console.error(res.error); return; }
+        let res = await writeRow(productRow, sbId);
+        const missing = res.error && (res.error.code === "PGRST116" || /0 rows|no rows|not found/i.test(res.error.message || ""));
+        if (missing) {
+          // La fila ya no existe en Supabase (producto borrado): insertar de nuevo.
+          let ins = await writeRow(productRow, null);
+          if (ins.error && ins.error.code === "23505" && pr.name) {
+            const { data: same } = await sb.from("products").select("id").ilike("name", sbLikeName(pr.name)).limit(1);
+            if (same && same.length) ins = await writeRow(productRow, same[0].id);
+          }
+          res = ins;
+          if (!res.error && res.data) {
+            pr.id = "sb_" + res.data.id;
+            pr._sbJustSaved = Date.now();
+            saveProducts(products);
+          }
+        }
+        if (res.error) { console.error(res.error); toast("No se pudo guardar en Supabase: " + res.error.message); return; }
         prod = res.data;
       } else {
         let res = await writeRow(productRow, null);
@@ -874,8 +891,19 @@
       p.data.published = $("editPublished").checked;
       p.data.inStock = $("editInStock").checked;
       if (pendingImage !== null) {
-        if (pendingImage === "") p.data.productImage = "";
-        else p.data.productImage = pendingImage;
+        const media = Array.isArray(p.data.productMedia) ? p.data.productMedia.slice() : [];
+        if (pendingImage === "") {
+          p.data.productImage = "";
+          // Borrar también de la galería: si queda la foto vieja en productMedia,
+          // syncProductToSupabase la vuelve a usar como portada al guardar.
+          p.data.productMedia = media.filter(m => m && m.type !== "image");
+        } else {
+          p.data.productImage = pendingImage;
+          const idx = media.findIndex(m => m && m.type === "image");
+          if (idx >= 0) media[idx] = { type: "image", url: pendingImage };
+          else media.unshift({ type: "image", url: pendingImage });
+          p.data.productMedia = media;
+        }
       }
       saveProducts(products);
       pendingImage = null;
@@ -1123,6 +1151,26 @@
         applySupabaseRows(await fetchSupabaseProducts());
         toast("Sesión iniciada");
       });
+    }
+
+    // Purgar de la lista local los productos sb_ que ya no existen en Supabase
+    // (fantasmas que quedaron en products.json o en localStorage). Los productos
+    // locales todavía no sincronizados (ids que no empiezan con sb_) se conservan.
+    if (sb) {
+      fetchSupabaseProducts().then((rows) => {
+        if (!Array.isArray(rows)) return;
+        const remoteIds = new Set(rows.map((p) => p.id));
+        const before = products.length;
+        products = products.filter((p) => {
+          if (!p || !p.id) return false;
+          if (!String(p.id).startsWith("sb_") || remoteIds.has(p.id)) return true;
+          return p._sbJustSaved && (Date.now() - p._sbJustSaved) < 60000;
+        });
+        if (products.length !== before) {
+          saveProducts(products);
+          render();
+        }
+      }).catch(() => {});
     }
 
     render();
