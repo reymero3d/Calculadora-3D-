@@ -82,6 +82,7 @@
     @media (min-width: 1024px) { .bottom-bar { display: none; } }
     .search-bar { display: flex; gap: .5rem; margin-top: 1.5rem; }
     .search-bar input { flex: 1; }
+    .search-bar select { flex: 0 0 auto; }
     .stats { display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
     .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: .6rem 1rem; font-size: .8rem; }
     .stat b { font-family: "JetBrains Mono", monospace; color: var(--accent); }
@@ -134,6 +135,10 @@
       <input type="text" id="searchInput" placeholder="Buscar producto...">
       <select id="categoryFilter" style="padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:3px;background:var(--surface);color:var(--text);font-size:.9rem;">
         <option value="">Todas las categorías</option>
+      </select>
+      <select id="sortSelect" aria-label="Ordenar productos" style="padding:.6rem .8rem;border:1.5px solid var(--border);border-radius:3px;background:var(--surface);color:var(--text);font-size:.9rem;">
+        <option value="name">Nombre (A–Z)</option>
+        <option value="newest">Último subido</option>
       </select>
       <button class="btn btn-ghost" id="clearAllBtn">Limpiar todo</button>
     </div>
@@ -679,6 +684,8 @@
           rawPrice: c.raw_price || r.price || 0,
           published: r.published,
           inStock: r.in_stock,
+          createdAt: r.created_at || "",
+          updatedAt: r.updated_at || "",
         },
       };
     }
@@ -787,6 +794,7 @@
 
     let searchTerm = "";
     let categoryFilter = "";
+    let sortMode = "name";
     let editingIndex = -1;
     let pendingImage = null; // null = no change, "" = removed, string = new image
 
@@ -924,11 +932,24 @@
         cfEl.innerHTML = '<option value="">Todas las categorías</option>' + cats.map(c => '<option value="' + c + '">' + c + '</option>').join("");
         if (cur && cats.includes(cur)) cfEl.value = cur;
       }
+      const sortEl = $("sortSelect");
+      const activeSort = sortEl ? sortEl.value : sortMode;
+      const orderIndex = new Map(products.map((p, idx) => [p, idx]));
       const filtered = products.filter(p => {
         const matchSearch = !searchTerm || (p.name||"").toLowerCase().includes(searchTerm.toLowerCase()) || ((p.data&&p.data.productName)||"").toLowerCase().includes(searchTerm.toLowerCase());
         const matchCat = !categoryFilter || ((p.data && p.data.category) === categoryFilter);
         return matchSearch && matchCat;
-      }).sort((a, b) => (a.name || "").localeCompare(b.name || "", "es", { sensitivity: "base" }));
+      });
+      if (activeSort === "newest") {
+        filtered.sort((a, b) => {
+          const ta = Date.parse((a.data && a.data.createdAt) || "") || 0;
+          const tb = Date.parse((b.data && b.data.createdAt) || "") || 0;
+          if (tb !== ta) return tb - ta;
+          return (orderIndex.get(b) || 0) - (orderIndex.get(a) || 0);
+        });
+      } else {
+        filtered.sort((a, b) => (a.name || "").localeCompare(b.name || "", "es", { sensitivity: "base" }));
+      }
       const catalog = $("catalog");
       if (filtered.length === 0) {
         catalog.innerHTML = "";
@@ -1054,6 +1075,13 @@
     if (cfEl) {
       cfEl.addEventListener("change", (e) => {
         categoryFilter = e.target.value;
+        render();
+      });
+    }
+    const sortEl = $("sortSelect");
+    if (sortEl) {
+      sortEl.addEventListener("change", (e) => {
+        sortMode = e.target.value;
         render();
       });
     }
